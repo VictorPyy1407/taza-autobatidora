@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Taza mezcladora VG Shop">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26ACA2"/>
+      <stop offset="1" stop-color="#076B65"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <path d="M17 18h29l-3 30c-.3 3-2.8 5-5.8 5H25.8c-3 0-5.5-2-5.8-5z" fill="#fff"/>
+  <path d="M46 24h3a8 8 0 0 1 0 16h-4" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="31.5" cy="19" rx="14.5" ry="5" fill="#171817"/>
+  <path d="M24 19c2-3 13-3 15 0-2 3-13 3-15 0z" fill="#6F4934"/>
+  <path d="M29 18c2-2 5-2 7 0-1 2-6 2-7 0z" fill="#67DED4"/>
+</svg>
